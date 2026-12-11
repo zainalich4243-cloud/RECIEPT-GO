@@ -2,6 +2,7 @@
 .gradle
 .kotlin
 /local.properties
+local.properties
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
@@ -10,9 +11,13 @@
 /.idea/assetWizardSettings.xml
 .DS_Store
 /build
+/app/build
 /captures
 .externalNativeBuild
 .cxx
-local.properties
 .env
+*.jks
+*.keystore
+!debug.keystore.base64
 debug.keystore
+.build-outputs/

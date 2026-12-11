@@ -1,4 +1,80 @@
 <resources>
     <string name="app_name">Receipt Go</string>
     <string name="tagline">Create. Print. Share.</string>
+    <string name="powered_by_zaod">POWERED BY ZAOD</string>
+    <string name="default_receipt_branding_footer">Made with Receipt Go by ZAOD</string>
+
+    <!-- Navigation & Dashboard -->
+    <string name="create_receipt">+ Create Receipt</string>
+    <string name="create_invoice">+ Create Invoice</string>
+    <string name="dashboard_overview">Overview</string>
+    <string name="todays_sales">Today\'s Sales</string>
+    <string name="todays_receipts">Today\'s Docs</string>
+    <string name="total_all_time">All-Time Total</string>
+    <string name="quick_actions">Workspace</string>
+    <string name="nav_history">History</string>
+    <string name="nav_history_sub">Receipts &amp; invoices</string>
+    <string name="nav_products">Products</string>
+    <string name="nav_products_sub">Catalog &amp; barcodes</string>
+    <string name="nav_printer">Printer</string>
+    <string name="nav_printer_sub">58mm / 80mm POS</string>
+    <string name="nav_backup">Backup</string>
+    <string name="nav_backup_sub">.zaod archive</string>
+    <string name="nav_shop_profile">Shop Profile</string>
+    <string name="nav_about">About &amp; Legal</string>
+    <string name="recent_receipts">Recent Activity</string>
+    <string name="view_all">View All</string>
+    <string name="empty_recent_title">No receipts created yet</string>
+    <string name="empty_recent_subtitle">Tap Create Receipt to generate a bill in under 30 seconds.</string>
+
+    <!-- Create Receipt / Invoice -->
+    <string name="new_receipt">New Receipt</string>
+    <string name="new_invoice">New Invoice</string>
+    <string name="doc_type_receipt">Receipt</string>
+    <string name="doc_type_invoice">Invoice</string>
+    <string name="due_date">Due Date</string>
+    <string name="invoice_status">Status</string>
+    <string name="status_paid">Paid</string>
+    <string name="status_unpaid">Unpaid</string>
+    <string name="status_partial">Partial</string>
+    <string name="customer_name_optional">Customer Name (Optional)</string>
+    <string name="walk_in_customer">Walk-in Customer</string>
+    <string name="scan_barcode">Scan</string>
+    <string name="voice_receipt">Voice</string>
+    <string name="add_item">Add Item</string>
+    <string name="save_and_preview">Save &amp; Preview</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="discount">Discount</string>
+    <string name="tax_gst">Tax / GST</string>
+    <string name="net_total">NET TOTAL</string>
+    <string name="payment_method">Payment Method</string>
+
+    <!-- Products & Scanner -->
+    <string name="products_title">Products Catalog</string>
+    <string name="scan_to_add">Scan to Add</string>
+    <string name="search_products_hint">Search by product name or barcode...</string>
+    <string name="empty_products_title">No saved products yet</string>
+    <string name="empty_products_subtitle">Add products manually or scan a barcode for instant billing.</string>
+    <string name="scanner_title">Barcode Scanner</string>
+
+    <!-- History & Detail -->
+    <string name="history_title">History</string>
+    <string name="search_history_hint">Search receipt #, customer, or item...</string>
+    <string name="print_receipt">Print</string>
+    <string name="share_whatsapp">WhatsApp</string>
+    <string name="share_other">Share</string>
+    <string name="export_pdf">PDF</string>
+    <string name="export_image">Image</string>
+
+    <!-- Backup & Settings -->
+    <string name="backup_title">.zaod Backup &amp; Restore</string>
+    <string name="create_zaod_backup">Create .zaod backup</string>
+    <string name="restore_zaod_backup">Restore from .zaod file</string>
+    <string name="language_ui">App Language</string>
+    <string name="language_receipt">Receipt Language</string>
+    <string name="about_title">About Receipt Go</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="contact_support">Contact ZAOD Support</string>
+    <string name="printer_guide_title">How to connect a printer</string>
 </resources>

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <paths>
     <cache-path name="shared_receipts" path="receipts/" />
+    <cache-path name="shared_backups" path="backups/" />
     <files-path name="shop_logos" path="logos/" />
     <files-path name="receipt_files" path="receipts/" />
 </paths>

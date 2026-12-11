@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Receipt Go</string>
+    <string name="tagline">بنائیں۔ پرنٹ کریں۔ شیئر کریں۔</string>
+    <string name="powered_by_zaod">POWERED BY ZAOD</string>
+    <string name="default_receipt_branding_footer">Made with Receipt Go by ZAOD</string>
+
+    <!-- Navigation & Dashboard -->
+    <string name="create_receipt">+ نئی رسید بنائیں</string>
+    <string name="create_invoice">+ نیا انوائس بنائیں</string>
+    <string name="dashboard_overview">جائزہ</string>
+    <string name="todays_sales">آج کی فروخت</string>
+    <string name="todays_receipts">آج کی رسیدیں</string>
+    <string name="total_all_time">کل رسیدیں</string>
+    <string name="quick_actions">سہولیات</string>
+    <string name="nav_history">ریکارڈ</string>
+    <string name="nav_history_sub">رسیدیں اور انوائس</string>
+    <string name="nav_products">مصنوعات</string>
+    <string name="nav_products_sub">فہرست اور بارکوڈ</string>
+    <string name="nav_printer">پرنٹر</string>
+    <string name="nav_printer_sub">58mm / 80mm تھرمل</string>
+    <string name="nav_backup">بیک اپ</string>
+    <string name="nav_backup_sub">.zaod محفوظ فائل</string>
+    <string name="nav_shop_profile">دکان کی تفصیل</string>
+    <string name="nav_about">تعارف اور قوانین</string>
+    <string name="recent_receipts">حالیہ رسیدیں</string>
+    <string name="view_all">سب دیکھیں</string>
+    <string name="empty_recent_title">ابھی تک کوئی رسید نہیں بنی</string>
+    <string name="empty_recent_subtitle">30 سیکنڈ میں بل بنانے کے لیے نئی رسید پر کلک کریں۔</string>
+
+    <!-- Create Receipt / Invoice -->
+    <string name="new_receipt">نئی رسید</string>
+    <string name="new_invoice">نیا انوائس</string>
+    <string name="doc_type_receipt">رسید</string>
+    <string name="doc_type_invoice">انوائس</string>
+    <string name="due_date">آخری تاریخ</string>
+    <string name="invoice_status">حالت</string>
+    <string name="status_paid">ادا شدہ</string>
+    <string name="status_unpaid">غیر ادا شدہ</string>
+    <string name="status_partial">جزوی ادا</string>
+    <string name="customer_name_optional">گاہک کا نام (اختیاری)</string>
+    <string name="walk_in_customer">نقد گاہک</string>
+    <string name="scan_barcode">اسکین</string>
+    <string name="voice_receipt">آواز سے</string>
+    <string name="add_item">آئٹم شامل کریں</string>
+    <string name="save_and_preview">محفوظ کریں اور دیکھیں</string>
+    <string name="subtotal">ذیلی کل</string>
+    <string name="discount">رعایت</string>
+    <string name="tax_gst">ٹیکس / جی ایس ٹی</string>
+    <string name="net_total">کل واجب الادا</string>
+    <string name="payment_method">ادائیگی کا طریقہ</string>
+
+    <!-- Products & Scanner -->
+    <string name="products_title">مصنوعات کی فہرست</string>
+    <string name="scan_to_add">اسکین کر کے شامل کریں</string>
+    <string name="search_products_hint">نام یا بارکوڈ سے تلاش کریں...</string>
+    <string name="empty_products_title">کوئی مصنوعات محفوظ نہیں ہیں</string>
+    <string name="empty_products_subtitle">تیز بلنگ کے لیے مصنوعات شامل کریں یا بارکوڈ اسکین کریں۔</string>
+    <string name="scanner_title">بارکوڈ اسکینر</string>
+
+    <!-- History & Detail -->
+    <string name="history_title">رسیدوں کا ریکارڈ</string>
+    <string name="search_history_hint">رسید نمبر، گاہک یا آئٹم تلاش کریں...</string>
+    <string name="print_receipt">پرنٹ</string>
+    <string name="share_whatsapp">واٹس ایپ</string>
+    <string name="share_other">شیئر</string>
+    <string name="export_pdf">PDF محفوظ</string>
+    <string name="export_image">تصویر محفوظ</string>
+
+    <!-- Backup & Settings -->
+    <string name="backup_title">.zaod بیک اپ اور بحالی</string>
+    <string name="create_zaod_backup">.zaod بیک اپ بنائیں</string>
+    <string name="restore_zaod_backup">.zaod فائل بحال کریں</string>
+    <string name="language_ui">ایپ کی زبان</string>
+    <string name="language_receipt">رسید کی زبان</string>
+    <string name="about_title">تعارف</string>
+    <string name="privacy_policy">پرائیویسی پالیسی</string>
+    <string name="terms_of_service">استعمال کی شرائط</string>
+    <string name="contact_support">ZAOD سپورٹ سے رابطہ</string>
+    <string name="printer_guide_title">پرنٹر جوڑنے کا طریقہ</string>
+</resources>
